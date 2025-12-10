@@ -1,2 +1,2 @@
-# second-repo
-this is my second repo..
+# First-repo
+this is my first repo..
